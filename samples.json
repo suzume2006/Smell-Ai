@@ -1,0 +1,8 @@
+{
+  "coffee": ["SCc1ccco1", "COc1ccccc1O", "Cc1cnccn1", "O=Cc1ccco1", "C=Cc1ccc(O)c(OC)c1", "CCC(=O)C(C)=O"],
+  "vanilla candle": ["COc1cc(C=O)ccc1O", "CCOc1cc(C=O)ccc1O", "O=c1ccc2ccccc2o1", "O=Cc1ccc2OCOc2c1"],
+  "mint": ["CC(C)C1CCC(C)CC1O", "CC(C)C1CCC(C)CC1=O", "CC(=C)C1CC=C(C)C(=O)C1", "CC12CCC(CC1)C(C)(C)O2", "CC1CCC(=C(C)C)C(=O)C1"],
+  "lemon": ["CC(=C)C1CCC(C)=CC1", "CC(C)=CCCC(C)=CC=O", "CC(C)=CCCC(C)(O)C=C", "C=C1CCC2CC1C2(C)C"],
+  "banana": ["CC(C)CCOC(C)=O", "CCCC(=O)OCCC(C)C", "CCCCOC(C)=O", "CCCC(=O)OCC", "CCCCCCOC(C)=O"],
+  "wood smoke": ["COc1ccccc1O", "COc1cc(C)ccc1O", "COc1cccc(OC)c1O", "Cc1ccccc1O", "CCc1ccc(O)c(OC)c1", "Oc1ccccc1"]
+}
